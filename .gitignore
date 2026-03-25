@@ -1,0 +1,6 @@
+/backend/.env
+/backend/.venv
+/backend/__pycache__
+/frontend/node_modules
+/proxy-server/node_modules
+/.claude/skills/ui-ux-pro-max/scripts/__pycache__

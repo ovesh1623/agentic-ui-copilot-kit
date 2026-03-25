@@ -1,0 +1,22 @@
+{
+  "name": "copilotkit-proxy",
+  "version": "1.0.0",
+  "description": "CopilotKit runtime proxy — bridges React frontend to the Python AG-UI agent",
+  "scripts": {
+    "dev": "tsx watch server.ts",
+    "start": "tsx server.ts"
+  },
+  "dependencies": {
+    "@ag-ui/client": "^0.0.48",
+    "@copilotkit/runtime": "^1.54.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.14.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}
